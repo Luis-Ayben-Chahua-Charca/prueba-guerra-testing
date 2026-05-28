@@ -1,0 +1,13 @@
+# Archivos de entorno
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+# Entorno virtual de Python
+.venv/
+venv/
+ENV/
+
+# Archivos de respaldo o ejemplo
+.env.example
